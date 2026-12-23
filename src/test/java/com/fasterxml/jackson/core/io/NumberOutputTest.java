@@ -88,7 +88,7 @@ class NumberOutputTest
     // but has been run to verify full range manually
     @Test
     // Comment out for manual testing:
-    @Disabled
+    @Disabled("full range not included in CI since code shouldn't change; run manually")
     void divBy1000FullRange() {
         // To get to Integer.MAX_VALUE, need to check for overflow
         for (int number = 0; number >= 0; ++number) {
